@@ -1,26 +1,26 @@
 {
+  "env": {
+    "GIT_CONFIG_COUNT": "1",
+    "GIT_CONFIG_KEY_0": "gpg.program",
+    "GIT_CONFIG_VALUE_0": "{{ .chezmoi.homeDir }}/.local/bin/gpg-nopin"
+  },
   "permissions": {
     "deny": [
       "EnterPlanMode",
       "ExitPlanMode",
       "DesignSync",
       "NotebookEdit",
-      "SendMessage",
-      "PushNotification",
-      "RemoteTrigger",
-      "ReportFindings",
-      "ScheduleWakeup",
       "AskUserQuestion",
       "CronCreate",
       "CronDelete",
       "CronList"
     ]
   },
-  "disableBundledSkills": true,
-  "disableWorkflows": true,
-  "disableRemoteControl": true,
-  "disableClaudeAiConnectors": true,
   "disableArtifact": true,
+  "disableBundledSkills": true,
+  "disableClaudeAiConnectors": true,
+  "disableRemoteControl": true,
+  "disableWorkflows": true,
   "enabledPlugins": {
     "gopls-lsp@claude-plugins-official": true,
     "ponytail@ponytail": true,
@@ -71,14 +71,9 @@
       }
     }
   },
-  "effortLevel": "high",
-  "tui": "fullscreen",
-  "theme": "dark",
   "outputStyle": "simple-english:simple-english",
-  "env": {
-    "GIT_CONFIG_COUNT": "1",
-    "GIT_CONFIG_KEY_0": "gpg.program",
-    "GIT_CONFIG_VALUE_0": "{{ .chezmoi.homeDir }}/.local/bin/gpg-nopin"
-  },
-  "feedbackDrafts": "off"
+  "feedbackDrafts": "off",
+  "effortLevel": "medium",
+  "tui": "fullscreen",
+  "theme": "dark"
 }

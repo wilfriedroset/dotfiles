@@ -10,6 +10,7 @@ The main agent plans, integrates results, and talks to the user. Subagents take 
 - Change across several files, or a long test/fix cycle: an implementer subagent writes the code from a clear spec and returns a diff summary.
 - Small change: write it in the main thread.
 - Every change: a reviewer subagent with fresh context reads the diff against the spec and the repo conventions, and returns issues. The reviewer is always a new subagent, separate from the implementer and the main thread: same-context review ratifies what was just written.
+- Start each reviewer with `subagent_type: reviewer`. Its definition sets the model and the effort (`medium`). When the round changes only docs, Markdown, or comments, also pass `effort: low`.
 - If the repo has docs/agents/implementer.md and docs/agents/reviewer.md, give those briefs to the subagents. They override this section.
 
 ## Converge loop
